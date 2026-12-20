@@ -6,6 +6,7 @@
     "start": "node bot.js"
   },
   "dependencies": {
+    "puppeteer": "^24.0.0",
     "whatsapp-web.js": "^1.26.0",
     "qrcode-terminal": "^0.12.0"
   }
