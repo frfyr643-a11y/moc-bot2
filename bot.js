@@ -153,4 +153,4 @@ app.get('/webhook', (req, res) => {
   res.send(req.query['hub.challenge']);
 });
 
-app.listen(3000, () => console.log("Bot خدام على 3000"));
+app.listen(process.env.PORT || 3000, () => console.log("Bot خدام"));
